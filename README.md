@@ -10,4 +10,4 @@ At MIT’s Mass Ave station, departures outnumbered arrivals by just 54 in March
 Blue-side teams won 52.5% of 12,529 professional matches. I tested the gap with 1,000 permutations and built models to predict the winner from the first 15 minutes of play.
 
 **[Data visualization portfolio](https://jtw010-dot.github.io/portfolio/)** · HTML, CSS, JavaScript  
-Explore my visual essays on U.S. carbon emissions and how the estimated share of ultra-processed foods varies across three grocery stores and 15 food groups.
+Explore the interactive maps, charts and visual essays I built at UC San Diego.
